@@ -16,7 +16,7 @@ Open `aflatoun-proposal.html` in any browser — no build step, no dependencies,
 |------|-------------|
 | `aflatoun-proposal.html` | The full interactive proposal |
 | `Outlook-iotbpl0e.png` | Aflatoun International logo (used in the header) |
-| `naijeria_toweett_cv_transform_health.docx.pdf` | CV / supporting document |
+| `naijeria_toweett_cv.pdf` | CV / supporting document |
 
 ## Proposal sections
 
@@ -51,5 +51,5 @@ Year 2+ running costs: **EUR 1,200–2,000/year** — no licence fees, no per-us
 
 ## Proposer
 
-**Naijeria Toweett** — Founder, Tich Labs & Mama Tech | Co-founder & CTO, Season
+**Naijeria Toweett** — Founder, Tich Labs & Mama Tech
 naijeria@gmail.com
