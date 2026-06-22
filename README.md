@@ -14,7 +14,7 @@ Open `aflatoun-proposal.html` in any browser — no build step, no dependencies,
 
 | File | Description |
 |------|-------------|
-| `aflatoun-proposal.html` | The full interactive proposal |
+| `index.html` | The full interactive proposal (served by GitHub Pages) |
 | `Outlook-iotbpl0e.png` | Aflatoun International logo (used in the header) |
 | `naijeria_toweett_cv.pdf` | CV / supporting document |
 

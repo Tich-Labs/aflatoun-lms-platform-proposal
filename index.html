@@ -31,6 +31,7 @@ section.view{display:none!important;}section.view.active{display:block!important
 .sb-link{border-left:3px solid transparent;transition:all .15s;}.sb-link:hover{background:rgba(0,120,192,0.07);color:#0054A8;}.sb-link.active{background:rgba(0,120,192,0.1);color:#0054A8;border:1px solid rgba(0,120,192,0.3);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-weight:600;}
 .tl-m{flex:1;height:18px;border-radius:3px;background:#D4C4BD;}.tl-m.on{background:#0054A8;}.tl-m.support{background:#0078C0;opacity:.55;}
 .progbar{height:4px;background:#D4C4BD;border-radius:3px;overflow:hidden;}.progbar-fill{height:100%;background:#0078C0;}
+.role-btn{font-size:.875rem;font-weight:600;padding:.375rem .75rem;border-radius:.5rem;cursor:pointer;border:1px solid #D4C4BD;background:#fff;color:#111;transition:all .15s;}.role-btn:hover{border-color:#0054A8;color:#0054A8;}.role-btn.active{background:#0054A8;color:#fff;border-color:#0054A8;}
 .mnav-toggle{display:none;background:none;border:none;color:#0054A8;font-size:1.2rem;cursor:pointer;}
 .typingdots{display:flex;gap:4px;padding:.2rem 0;}.typingdots span{width:5px;height:5px;border-radius:50%;background:#0054A8;opacity:.4;animation:tbounce 1.1s infinite;}
 .typingdots span:nth-child(2){animation-delay:.18s}.typingdots span:nth-child(3){animation-delay:.36s}
@@ -40,7 +41,6 @@ section.view{display:none!important;}section.view.active{display:block!important
 <!-- Deployed via GitHub Pages -->
 </head>
 <body>
-
 <div class="platform-frame">
 
   <div class="h-16 flex items-center justify-between px-7 bg-white border-b border-[#D4C4BD] sticky top-0 z-50">
@@ -71,7 +71,7 @@ section.view{display:none!important;}section.view.active{display:block!important
       <button class="sb-link flex items-center gap-2 w-full text-left px-5 py-2 text-sm font-medium text-black bg-transparent border-none cursor-pointer font-sans" data-view="welcome" onclick="goTo('welcome')"><span class="w-6 text-center text-sm shrink-0 opacity-70 font-semibold">02</span> Welcome</button>
       <button class="sb-link flex items-center gap-2 w-full text-left px-5 py-2 text-sm font-medium text-black bg-transparent border-none cursor-pointer font-sans" data-view="context" onclick="goTo('context')"><span class="w-6 text-center text-sm shrink-0 opacity-70 font-semibold">03</span> The need</button>
 
-      <div class="text-sm font-medium tracking-widest uppercase text-[#6B7280] px-5 mt-4 mb-1">Platform sections</div>
+      <div class="text-sm font-medium tracking-widest uppercase text-[#6B7280] px-5 mt-4 mb-1">Product proposal</div>
       <button class="sb-link flex items-center gap-2 w-full text-left px-5 py-2 text-sm font-medium text-black bg-transparent border-none cursor-pointer font-sans" data-view="training" onclick="goTo('training')"><span class="w-6 text-center text-sm shrink-0 opacity-70 font-semibold">A</span> Training Hub</button>
       <button class="sb-link flex items-center gap-2 w-full text-left px-5 py-2 text-sm font-medium text-black bg-transparent border-none cursor-pointer font-sans" data-view="elearning" onclick="goTo('elearning')"><span class="w-6 text-center text-sm shrink-0 opacity-70 font-semibold">B</span> eLearning Centre</button>
       <button class="sb-link flex items-center gap-2 w-full text-left px-5 py-2 text-sm font-medium text-black bg-transparent border-none cursor-pointer font-sans" data-view="ai" onclick="goTo('ai')"><span class="w-6 text-center text-sm shrink-0 opacity-70 font-semibold">C</span> AI Learning Assistant</button>
@@ -94,24 +94,27 @@ section.view{display:none!important;}section.view.active{display:block!important
     </nav>
 
     <main class="p-10" id="mainContent">
-
-      <!-- ============ COURSE LANDING PAGE ============ -->
+<!-- ============ COURSE LANDING PAGE ============ -->
       <section class="view active" id="view-course">
         
         <div class="bg-[#0054A8] rounded-xl px-10 py-12 mb-8 text-white relative overflow-hidden -mx-10">
-          <div class="text-sm font-semibold tracking-widest uppercase bg-[#e8bc23] text-[#0054A8] px-3 py-1 rounded-lg inline-block mb-5">Proposal &middot; Aflatoun Learn</div>
-          <h1 class="text-3xl font-bold leading-tight max-w-3xl">The brief points to a broader need: a durable, accessible learning infrastructure for partners and programme teams.</h1>
-          <p class="text-sm max-w-full mt-4 opacity-85">Based on the ToR, this proposal is framed around the operational requirements of a distributed learning ecosystem: safeguarding, accessibility, localisation, and long-term sustainability.</p>
-          <div class="flex gap-3 mt-7">
-            <button class="bg-[#e8bc23] text-[#0054A8] border-none px-8 py-3 rounded-lg text-sm font-bold cursor-pointer" onclick="goTo('elearning')">Review the proposed programme sections</button>
-            <button class="bg-transparent text-white border-2 border-white/30 px-8 py-3 rounded-lg text-sm font-semibold cursor-pointer" onclick="goTo('budget')">See budget and delivery &rarr;</button>
-          </div>
-          <div class="flex gap-6 mt-8 pt-6 border-t border-white/20 flex-wrap">
-            <div class="text-center"><div class="text-sm uppercase tracking-wider">Programme scope</div><div class="text-sm font-semibold">400+ partners</div></div>
-            <div class="text-center"><div class="text-sm uppercase tracking-wider">Geographic reach</div><div class="text-sm font-semibold">100 countries</div></div>
-            <div class="text-center"><div class="text-sm uppercase tracking-wider">Safeguarding</div><div class="text-sm font-semibold">Access control</div></div>
-            <div class="text-center"><div class="text-sm uppercase tracking-wider">Accessibility</div><div class="text-sm font-semibold">Connectivity</div></div>
-            <div class="text-center"><div class="text-sm uppercase tracking-wider">Sustainability</div><div class="text-sm font-semibold">Long-term</div></div>
+          <div class="flex gap-10 items-start">
+            <div class="flex-1 min-w-0">
+              <div class="text-sm font-semibold tracking-widest uppercase bg-[#e8bc23] text-[#0054A8] px-3 py-1 rounded-lg inline-block mb-5">Proposal &middot; Aflatoun Learn</div>
+              <h1 class="text-[clamp(1.7rem,3vw,2.6rem)] font-bold leading-tight w-full">The brief points to a broader need: a durable, accessible learning infrastructure for partners and programme teams.</h1>
+              <p class="text-sm w-full mt-4 opacity-85">Based on the ToR, this proposal is framed around the operational requirements of a distributed learning ecosystem: safeguarding, accessibility, localisation, and long-term sustainability.</p>
+              <div class="flex gap-3 mt-7 flex-wrap">
+                <button class="bg-[#e8bc23] text-[#0054A8] border-none px-8 py-3 rounded-lg text-sm font-bold cursor-pointer" onclick="goTo('elearning')">Review the proposed programme sections</button>
+                <button class="bg-transparent text-white border-2 border-white/30 px-8 py-3 rounded-lg text-sm font-semibold cursor-pointer" onclick="goTo('budget')">See budget and delivery &rarr;</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3 shrink-0 w-64">
+              <div class="bg-white/10 rounded-lg p-3 text-center"><div class="text-xl font-bold">400+</div><div class="text-xs uppercase tracking-wider opacity-80 mt-0.5">Partners</div></div>
+              <div class="bg-white/10 rounded-lg p-3 text-center"><div class="text-xl font-bold">100</div><div class="text-xs uppercase tracking-wider opacity-80 mt-0.5">Countries</div></div>
+              <div class="bg-white/10 rounded-lg p-3 text-center"><div class="text-xl font-bold">8</div><div class="text-xs uppercase tracking-wider opacity-80 mt-0.5">Months</div></div>
+              <div class="bg-white/10 rounded-lg p-3 text-center"><div class="text-xl font-bold">24.4k</div><div class="text-xs uppercase tracking-wider opacity-80 mt-0.5">EUR Year 1</div></div>
+              <div class="bg-white/10 rounded-lg p-3 text-center col-span-2"><div class="text-xl font-bold">4</div><div class="text-xs uppercase tracking-wider opacity-80 mt-0.5">Platform sections</div></div>
+            </div>
           </div>
         </div>
 
@@ -237,8 +240,7 @@ section.view{display:none!important;}section.view.active{display:block!important
           <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" onclick="goTo('welcome')"><span style="text-align:right;"><span class="text-sm uppercase tracking-wider text-[#6B7280] block">Next</span>Welcome</span> &rarr;</button>
         </div>
       </section>
-
-      <!-- ============ WELCOME / DASHBOARD ============ -->
+<!-- ============ WELCOME / DASHBOARD ============ -->
       <section class="view" id="view-welcome">
         
         <div class="bg-[#0054A8] rounded-lg p-5 text-white flex items-center justify-between mb-4">
@@ -259,28 +261,24 @@ section.view{display:none!important;}section.view.active{display:block!important
           <div class="text-sm font-bold text-[#0054A8]">Continue through the proposal</div>
           <div class="text-sm text-black">5 sections remaining</div>
         </div>
-        <div class="flex items-center gap-3 bg-white border border-[#D4C4BD] rounded-lg p-3 mb-2" style="cursor:pointer;" onclick="goTo('context')">
-          <div class="w-9 h-9 rounded bg-[#e8bc23] text-[#0054A8] flex items-center justify-center text-sm font-semibold shrink-0">03</div>
-          <div class="flex-1 min-w-0">
+        <div class="grid grid-cols-3 gap-3 mb-2">
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex flex-col gap-2" style="cursor:pointer;" onclick="goTo('context')">
+            <div class="w-9 h-9 rounded bg-[#e8bc23] text-[#0054A8] flex items-center justify-center text-sm font-semibold shrink-0">03</div>
             <div class="text-sm font-semibold text-[#0054A8]">The need &mdash; operational context and rationale</div>
             <div class="text-sm text-black">2 min read</div>
-            <div class="progbar"><div class="progbar-fill" style="width:0%"></div></div>
+            <div class="progbar mt-auto"><div class="progbar-fill" style="width:0%"></div></div>
           </div>
-        </div>
-        <div class="flex items-center gap-3 bg-white border border-[#D4C4BD] rounded-lg p-3 mb-2" style="cursor:pointer;" onclick="goTo('access')">
-          <div class="w-9 h-9 rounded bg-[#e8bc23] text-[#0054A8] flex items-center justify-center text-sm font-semibold shrink-0">E</div>
-          <div class="flex-1 min-w-0">
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex flex-col gap-2" style="cursor:pointer;" onclick="goTo('access')">
+            <div class="w-9 h-9 rounded bg-[#e8bc23] text-[#0054A8] flex items-center justify-center text-sm font-semibold shrink-0">E</div>
             <div class="text-sm font-semibold text-[#0054A8]">Roles &amp; access &mdash; safeguarding and permissions model</div>
             <div class="text-sm text-black">Interactive &middot; switch roles yourself</div>
-            <div class="progbar"><div class="progbar-fill" style="width:0%"></div></div>
+            <div class="progbar mt-auto"><div class="progbar-fill" style="width:0%"></div></div>
           </div>
-        </div>
-        <div class="flex items-center gap-3 bg-white border border-[#D4C4BD] rounded-lg p-3 mb-2" style="cursor:pointer;" onclick="goTo('budget')">
-          <div class="w-9 h-9 rounded bg-[#e8bc23] text-[#0054A8] flex items-center justify-center text-sm font-semibold shrink-0">11</div>
-          <div class="flex-1 min-w-0">
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex flex-col gap-2" style="cursor:pointer;" onclick="goTo('budget')">
+            <div class="w-9 h-9 rounded bg-[#e8bc23] text-[#0054A8] flex items-center justify-center text-sm font-semibold shrink-0">11</div>
             <div class="text-sm font-semibold text-[#0054A8]">Budget &mdash; itemised cost overview</div>
             <div class="text-sm text-black">1 min read</div>
-            <div class="progbar"><div class="progbar-fill" style="width:0%"></div></div>
+            <div class="progbar mt-auto"><div class="progbar-fill" style="width:0%"></div></div>
           </div>
         </div>
 
@@ -290,10 +288,10 @@ section.view{display:none!important;}section.view.active{display:block!important
         <p class="text-sm text-black mt-3">This proposal is a working prototype, not a PDF, because the fastest way to show you we understand the brief is to let you use the thing &mdash; navigate it the way a facilitator or partner admin would navigate the real platform.</p>
 
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">01</div><h4>10+ years shipping</h4><p>Public-facing digital products across health, governance, and education &mdash; from co-design to deployment, mostly for non-profits and coalitions like Aflatoun.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">02</div><h4>Built for zero handoff debt</h4><p>Every platform I deliver is designed to be run by the team that receives it &mdash; no ongoing developer dependency once we're done.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">03</div><h4>Sustainability is the brief</h4><p>I've turned down "impressive" stacks before because they cost too much to run. Aflatoun's running-cost constraint is one I already build around, by default.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">04</div><h4>Safeguarding-literate</h4><p>A decade in GBV response and SRH work means I don't treat access control and audit logging as a checkbox &mdash; I've built it where the stakes were real.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">01</div><h4 class="font-bold text-[#0054A8] mt-1">10+ years shipping</h4><p>Public-facing digital products across health, governance, and education &mdash; from co-design to deployment, mostly for non-profits and coalitions like Aflatoun.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">02</div><h4 class="font-bold text-[#0054A8] mt-1">Built for zero handoff debt</h4><p>Every platform I deliver is designed to be run by the team that receives it &mdash; no ongoing developer dependency once we're done.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">03</div><h4 class="font-bold text-[#0054A8] mt-1">Sustainability is the brief</h4><p>I've turned down "impressive" stacks before because they cost too much to run. Aflatoun's running-cost constraint is one I already build around, by default.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-bold tracking-widest uppercase text-black">04</div><h4 class="font-bold text-[#0054A8] mt-1">Safeguarding-literate</h4><p>A decade in GBV response and SRH work means I don't treat access control and audit logging as a checkbox &mdash; I've built it where the stakes were real.</p></div>
         </div>
 
         <div class="flex justify-between items-center mt-10 pt-6 border-t border-[#D4C4BD]">
@@ -301,23 +299,145 @@ section.view{display:none!important;}section.view.active{display:block!important
           <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" onclick="goTo('context')"><span style="text-align:right;"><span class="text-sm uppercase tracking-wider text-[#6B7280] block">Next</span>The need</span> &rarr;</button>
         </div>
       </section>
-
-      <!-- ============ CONTEXT / NEED ============ -->
+<!-- ============ CONTEXT / NEED ============ -->
       <section class="view" id="view-context">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Nearly 400 partners.<br/>One <em>scattered</em> system.</h1>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Nearly 400 partners.<br/>One <em>scattered</em> system.</h1>
         <p class="text-sm text-black max-w-full">Aflatoun's training and curriculum delivery today spans spreadsheets, email threads, shared drives, and ad hoc Zoom links &mdash; across 100 countries and several languages. The brief asks for one home for that work, gated correctly, and cheap enough to run for years.</p>
 
         <h2 class="text-lg font-bold text-[#0054A8] mb-3 mt-6">What I'm actually solving for</h2>
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4>Safeguarding is non-negotiable</h4><p>Curriculum access is gated by role, organisation, and age-group &mdash; not as a feature, but because the ToR is explicit this is a compliance requirement tied to child protection.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4>Low-bandwidth reality</h4><p>Partners are working from slow or intermittent connections in many of the 100 countries Aflatoun operates in. Mobile-first and lightweight isn't a nice-to-have.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4>Running costs can't creep</h4><p>A non-profit cannot absorb SaaS pricing that scales with users or storage. Year 2 onward has to be cheap, or the platform becomes a liability instead of an asset.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4>Must survive without us</h4><p>Aflatoun needs full autonomy &mdash; documentation, training, and a CMS their own staff can run, not a black box only the original developer understands.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4 class="font-bold text-[#0054A8] mt-1">Safeguarding is non-negotiable</h4><p>Curriculum access is gated by role, organisation, and age-group &mdash; not as a feature, but because the ToR is explicit this is a compliance requirement tied to child protection.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4 class="font-bold text-[#0054A8] mt-1">Low-bandwidth reality</h4><p>Partners are working from slow or intermittent connections in many of the 100 countries Aflatoun operates in. Mobile-first and lightweight isn't a nice-to-have.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4 class="font-bold text-[#0054A8] mt-1">Running costs can't creep</h4><p>A non-profit cannot absorb SaaS pricing that scales with users or storage. Year 2 onward has to be cheap, or the platform becomes a liability instead of an asset.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONSTRAINT</div><h4 class="font-bold text-[#0054A8] mt-1">Must survive without us</h4><p>Aflatoun needs full autonomy &mdash; documentation, training, and a CMS their own staff can run, not a black box only the original developer understands.</p></div>
         </div>
 
         <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #0078C0 !important;">
           <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">Our read of the brief</span>
           <p>This isn't a request for a website with files on it. It's a request for infrastructure that respects both the facilitator on a 3G connection in rural Uganda and the safeguarding officer who has to be able to prove, in an audit, exactly who accessed what curriculum and when.</p>
+        </div>
+
+        <h2 class="text-lg font-bold text-[#0054A8] mb-1 mt-8">Who this is actually for</h2>
+        <p class="text-sm text-black max-w-full mb-5">Before any screen gets designed, here's who uses this platform, what they're actually trying to get done, and what's broken about how they do it today. The five roles in the ToR aren't abstractions &mdash; each one has a different job, a different failure mode in the current system, and a different section of the platform that exists specifically because of them.</p>
+
+        <div class="grid grid-cols-1 gap-3 mb-6">
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 grid grid-cols-[160px_1fr_1fr] gap-4 items-start">
+            <div>
+              <div class="text-sm font-bold text-[#0054A8]">Super Administrator</div>
+              <div class="text-sm text-[#6B7280] mt-0.5">Aflatoun HQ staff</div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">Job to be done</div>
+              <p class="text-sm text-black">Keep the whole system safe and current &mdash; approve new partners, audit who accessed what, configure the platform as the network grows.</p>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">What's broken today</div>
+              <p class="text-sm text-black">No single audit trail. Access approvals happen over email and get lost. No way to prove compliance if asked.</p>
+            </div>
+          </div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 grid grid-cols-[160px_1fr_1fr] gap-4 items-start">
+            <div>
+              <div class="text-sm font-bold text-[#0054A8]">Content Manager</div>
+              <div class="text-sm text-[#6B7280] mt-0.5">Aflatoun programme staff</div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">Job to be done</div>
+              <p class="text-sm text-black">Publish and retire curricula, training recordings, and courses &mdash; and trust that old versions don't keep circulating.</p>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">What's broken today</div>
+              <p class="text-sm text-black">Multiple curriculum versions live in different drives at once. No version control, no way to deprecate cleanly.</p>
+            </div>
+          </div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 grid grid-cols-[160px_1fr_1fr] gap-4 items-start">
+            <div>
+              <div class="text-sm font-bold text-[#0054A8]">Partner Administrator</div>
+              <div class="text-sm text-[#6B7280] mt-0.5">Civil society / govt partner staff</div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">Job to be done</div>
+              <p class="text-sm text-black">Onboard their own facilitators quickly and be confident each one only sees what their programme has been approved for.</p>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">What's broken today</div>
+              <p class="text-sm text-black">No self-service onboarding. Every new facilitator is a manual request to Aflatoun HQ &mdash; slow, and easy to get wrong.</p>
+            </div>
+          </div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 grid grid-cols-[160px_1fr_1fr] gap-4 items-start">
+            <div>
+              <div class="text-sm font-bold text-[#0054A8]">Facilitator / Teacher</div>
+              <div class="text-sm text-[#6B7280] mt-0.5">Classroom-level delivery</div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">Job to be done</div>
+              <p class="text-sm text-black">Find the right curriculum for the age group in front of them, on a phone, on a slow connection, without losing their place.</p>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">What's broken today</div>
+              <p class="text-sm text-black">Curriculum PDFs sent over WhatsApp or email, often the wrong version, with no record of what they've already completed.</p>
+            </div>
+          </div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 grid grid-cols-[160px_1fr_1fr] gap-4 items-start">
+            <div>
+              <div class="text-sm font-bold text-[#0054A8]">Partner Staff</div>
+              <div class="text-sm text-[#6B7280] mt-0.5">Broader programme team</div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">Job to be done</div>
+              <p class="text-sm text-black">Build SFE knowledge at their own pace and see what the wider Aflatoun network is doing without needing curriculum access.</p>
+            </div>
+            <div>
+              <div class="text-sm font-semibold tracking-widest uppercase text-[#6B7280] mb-1">What's broken today</div>
+              <p class="text-sm text-black">No visibility into partner network activity at all. Onboarding materials exist only as static one-off documents.</p>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="text-lg font-bold text-[#0054A8] mb-1 mt-8">Needs &rarr; features, mapped directly</h2>
+        <p class="text-sm text-black max-w-full mb-4">Every feature in this proposal traces back to one of these needs. Nothing here is a feature we liked the look of.</p>
+
+        <div class="overflow-x-auto rounded-xl border border-[#D4C4BD] mb-6">
+          <table class="w-full text-sm">
+            <thead class="bg-[#0054A8] text-white">
+              <tr>
+                <th class="text-left px-4 py-3 font-semibold">What they need</th>
+                <th class="text-left px-4 py-3 font-semibold">What we build</th>
+                <th class="text-left px-4 py-3 font-semibold">Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-[#EAF4FB] border-t border-[#D4C4BD]">
+                <td class="px-4 py-3 text-black">One trusted place to find the right curriculum, fast, on a low-end phone</td>
+                <td class="px-4 py-3 text-[#0054A8] font-semibold">Training Hub (Section A)</td>
+                <td class="px-4 py-3 text-black">Facilitators currently lose time and risk using outdated material</td>
+              </tr>
+              <tr class="bg-white border-t border-[#D4C4BD]">
+                <td class="px-4 py-3 text-black">Self-paced upskilling that doesn't require a live facilitator every time</td>
+                <td class="px-4 py-3 text-[#0054A8] font-semibold">eLearning Centre (Section B)</td>
+                <td class="px-4 py-3 text-black">Distributed teams across 100 countries can't all be in the same room</td>
+              </tr>
+              <tr class="bg-[#F7F4EF] border-t border-[#D4C4BD]">
+                <td class="px-4 py-3 text-black">Quick answers to curriculum questions without waiting on HQ</td>
+                <td class="px-4 py-3 text-[#0054A8] font-semibold">AI Learning Assistant (Section C)</td>
+                <td class="px-4 py-3 text-black">Reduces the support load on Aflatoun programme staff at scale</td>
+              </tr>
+              <tr class="bg-[#EAF4FB] border-t border-[#D4C4BD]">
+                <td class="px-4 py-3 text-black">Visibility into the wider network's work, and a route to contribute to it</td>
+                <td class="px-4 py-3 text-[#0054A8] font-semibold">Collaboration Showcase (Section D)</td>
+                <td class="px-4 py-3 text-black">Partners want to see and be seen, not just consume</td>
+              </tr>
+              <tr class="bg-white border-t border-[#D4C4BD]">
+                <td class="px-4 py-3 text-black">Proof that only the right people see the right content, every time</td>
+                <td class="px-4 py-3 text-[#0054A8] font-semibold">RBAC &amp; audit logging (Section E)</td>
+                <td class="px-4 py-3 text-black">Non-negotiable given Aflatoun's work with children</td>
+              </tr>
+              <tr class="bg-[#F7F4EF] border-t border-[#D4C4BD]">
+                <td class="px-4 py-3 text-black">A platform that doesn't become a cost burden as the network grows</td>
+                <td class="px-4 py-3 text-[#0054A8] font-semibold">Open-source, self-hosted stack (Tech &amp; Stack)</td>
+                <td class="px-4 py-3 text-black">A non-profit can't absorb per-user SaaS pricing at 400+ partners</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #0078C0 !important;">
@@ -330,8 +450,7 @@ section.view{display:none!important;}section.view.active{display:block!important
           <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" onclick="goTo('training')"><span style="text-align:right;"><span class="text-sm uppercase tracking-wider text-[#6B7280] block">Next</span>Training Hub</span> &rarr;</button>
         </div>
       </section>
-
-      <!-- ============ TRAINING HUB ============ -->
+<!-- ============ TRAINING HUB ============ -->
       <section class="view" id="view-training">
         
         <div class="flex items-center justify-between mb-3">
@@ -372,15 +491,15 @@ section.view{display:none!important;}section.view.active{display:block!important
         <p class="text-sm text-black max-w-full" style="margin-bottom:1.3rem;">Live and recorded training, plus role- and organisation-gated curriculum access &mdash; the safeguarding-critical part of the build.</p>
 
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">LIVE</div><h4>Virtual training sessions</h4><p>Calendar-based scheduling, registration, facilitator controls (screen share, breakout rooms, polling), automated reminders, and attendance tracking.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">RECORDED</div><h4>Searchable session library</h4><p>Filterable by topic, programme type, age group, and date. Subtitles and transcripts. Viewing history and progress tracking per user.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CURRICULUM</div><h4>Role &amp; org-gated access</h4><p>Server-enforced authentication on every curriculum file &mdash; no preview, description, or attachment visible to unapproved users.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">AUDIT</div><h4>Full access logging</h4><p>Every curriculum access event logged and exportable, with periodic access-review prompts so permissions stay current.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">LIVE</div><h4 class="font-bold text-[#0054A8] mt-1">Virtual training sessions</h4><p>Calendar-based scheduling, registration, facilitator controls (screen share, breakout rooms, polling), automated reminders, and attendance tracking.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">RECORDED</div><h4 class="font-bold text-[#0054A8] mt-1">Searchable session library</h4><p>Filterable by topic, programme type, age group, and date. Subtitles and transcripts. Viewing history and progress tracking per user.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CURRICULUM</div><h4 class="font-bold text-[#0054A8] mt-1">Role &amp; org-gated access</h4><p>Server-enforced authentication on every curriculum file &mdash; no preview, description, or attachment visible to unapproved users.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">AUDIT</div><h4 class="font-bold text-[#0054A8] mt-1">Full access logging</h4><p>Every curriculum access event logged and exportable, with periodic access-review prompts so permissions stay current.</p></div>
         </div>
 
         <div class="bg-[#0054A8] rounded-lg p-5 my-6 text-white">
           <div class="text-sm font-semibold tracking-widest uppercase text-white block mb-1">Relevant experience</div>
-          <h4>Girl Effect &mdash; TEGA Tech e-learning platform</h4>
+          <h4 class="font-bold text-white mt-1">Girl Effect &mdash; TEGA Tech e-learning platform</h4>
           <p>As Tech Product Manager I led the redesign of a Moodle-based e-learning platform serving four countries (Kenya, Tanzania, Ethiopia, South Africa) &mdash; feature prioritisation, release planning, cross-country rollout, and training non-technical country teams to run it independently after handover.</p>
           <p class="text-sm opacity-80 mt-3"><strong>Why it matters for Aflatoun:</strong> same challenge of distributed learning across multiple countries and teams, same handover requirement.</p>
         </div>
@@ -449,10 +568,10 @@ section.view{display:none!important;}section.view.active{display:block!important
         <p class="text-sm text-black max-w-full" style="margin-bottom:1.3rem;">A full LMS module supporting H5P, SCORM 1.2/2004, xAPI, AICC, video, PDF, and audio &mdash; without locking Aflatoun into a single vendor's pricing.</p>
 
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">FORMATS</div><h4>Every standard the ToR lists</h4><p>H5P, SCORM 1.2/2004, xAPI, AICC, MP4, PDF, audio, and embedded iFrames &mdash; all natively playable, no extra software for the learner to install.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">LMS CORE</div><h4>Catalogue, enrolment, certificates</h4><p>Search and filter by topic, programme, language, level. Self- or admin-enrolment, prerequisite gating, automated certificate generation on completion.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">REACH</div><h4>Multilingual, mobile-first</h4><p>English, Dutch, Arabic (RTL), Spanish &mdash; interface and content. Full course functionality on a basic smartphone, not just desktop.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">REPORTING</div><h4>Exportable progress data</h4><p>Completion and progress data exportable by administrators &mdash; built for Aflatoun's own M&amp;E needs, not locked inside a dashboard only we can read.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">FORMATS</div><h4 class="font-bold text-[#0054A8] mt-1">Every standard the ToR lists</h4><p>H5P, SCORM 1.2/2004, xAPI, AICC, MP4, PDF, audio, and embedded iFrames &mdash; all natively playable, no extra software for the learner to install.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">LMS CORE</div><h4 class="font-bold text-[#0054A8] mt-1">Catalogue, enrolment, certificates</h4><p>Search and filter by topic, programme, language, level. Self- or admin-enrolment, prerequisite gating, automated certificate generation on completion.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">REACH</div><h4 class="font-bold text-[#0054A8] mt-1">Multilingual, mobile-first</h4><p>English, Dutch, Arabic (RTL), Spanish &mdash; interface and content. Full course functionality on a basic smartphone, not just desktop.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">REPORTING</div><h4 class="font-bold text-[#0054A8] mt-1">Exportable progress data</h4><p>Completion and progress data exportable by administrators &mdash; built for Aflatoun's own M&amp;E needs, not locked inside a dashboard only we can read.</p></div>
         </div>
 
         <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #0078C0 !important;">
@@ -462,7 +581,7 @@ section.view{display:none!important;}section.view.active{display:block!important
 
         <div class="bg-[#0054A8] rounded-lg p-5 my-6 text-white">
           <div class="text-sm font-semibold tracking-widest uppercase text-white block mb-1">Relevant experience</div>
-          <h4>AskRafikey &mdash; gamification &amp; progress layer</h4>
+          <h4 class="font-bold text-white mt-1">AskRafikey &mdash; gamification &amp; progress layer</h4>
           <p>Built the full gamification system for Kenya's first AI-powered SRHR chatbot &mdash; daily quizzes, points, badges, streaks, unlockable content &mdash; validated with youth at over 80% for fun, learning, and cultural relevance.</p>
           <p class="text-sm opacity-80 mt-3"><strong>Why it matters for Aflatoun:</strong> the same instinct for engagement-without-gimmick applies directly to course completion and certification in the eLearning Centre.</p>
           <a href="https://askrafikey.com" target="_blank" class="text-white underline">askrafikey.com &rarr;</a>
@@ -506,15 +625,15 @@ section.view{display:none!important;}section.view.active{display:block!important
         <p class="text-sm text-black max-w-full" style="margin-bottom:1.3rem;">Integration only. Aflatoun's existing AI tool stays Aflatoun's &mdash; we make it feel native inside the platform, nothing more.</p>
 
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">METHOD</div><h4>iFrame, API, or SSO pass-through</h4><p>We evaluate all three integration approaches against your existing tool's architecture, then recommend the one that keeps the experience seamless without us touching the model.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">OWNERSHIP</div><h4>Zero rights claimed over the AI tool</h4><p>The ToR is explicit and we agree completely: Aflatoun retains full ownership. Our scope is the doorway, not the room.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">ACCESS</div><h4>Authenticated users only</h4><p>The assistant sits behind the same login and role gating as the rest of the platform &mdash; no separate authentication step for users already logged in.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">DOCUMENTATION</div><h4>Fully tested and documented</h4><p>Whatever integration method we land on is documented thoroughly enough that a future developer &mdash; ours or not &mdash; can maintain it without guessing.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">METHOD</div><h4 class="font-bold text-[#0054A8] mt-1">iFrame, API, or SSO pass-through</h4><p>We evaluate all three integration approaches against your existing tool's architecture, then recommend the one that keeps the experience seamless without us touching the model.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">OWNERSHIP</div><h4 class="font-bold text-[#0054A8] mt-1">Zero rights claimed over the AI tool</h4><p>The ToR is explicit and we agree completely: Aflatoun retains full ownership. Our scope is the doorway, not the room.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">ACCESS</div><h4 class="font-bold text-[#0054A8] mt-1">Authenticated users only</h4><p>The assistant sits behind the same login and role gating as the rest of the platform &mdash; no separate authentication step for users already logged in.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">DOCUMENTATION</div><h4 class="font-bold text-[#0054A8] mt-1">Fully tested and documented</h4><p>Whatever integration method we land on is documented thoroughly enough that a future developer &mdash; ours or not &mdash; can maintain it without guessing.</p></div>
         </div>
 
         <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #0078C0 !important;">
           <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">Integration architecture note</span>
-          <p>The iFrame approach is the lightest lift but limits styling and offline behaviour. The API approach gives the richest UX but requires more development on both sides. The SSO pass-through is a middle ground &mdash; seamless login, then the AI tool runs in its own chrome. We evaluate all three in Phase 1 against your existing tool's architecture and recommend the one that fits, no guesswork.</p>
+          <p>The iFrame approach is the lightest lift but limits styling and offline behaviour. The API approach gives the richest UX but requires more development on both sides. The SSO pass-through is a middle ground &mdash; seamless login, then the AI tool runs in its own chrome. The right approach depends on the technical architecture of Aflatoun's existing tool — the specific integration method will be confirmed in Phase 1 Discovery once Aflatoun shares documentation for the tool. We will not commit to an approach before we understand what we are integrating with.</p>
         </div>
 
         <div class="bg-[#F7F4EF] border border-[#D4C4BD] rounded p-4 my-5">
@@ -576,15 +695,15 @@ section.view{display:none!important;}section.view.active{display:block!important
         <p class="text-sm text-black max-w-full" style="margin-bottom:1.3rem;">A filterable showcase of joint projects and partner-contributed outputs &mdash; with Aflatoun retaining final editorial control.</p>
 
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONTENT</div><h4>Six content types, one library</h4><p>Co-created courses, collaborative videos, joint research, field stories, shared toolkits, and campaign materials &mdash; filterable by partner, type, year, and region.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">GOVERNANCE</div><h4>Submission &rarr; review &rarr; publish</h4><p>Partner organisations can contribute; nothing goes live without Aflatoun's review and approval. Editorial control stays exactly where the ToR places it.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">ATTRIBUTION</div><h4>Every item credited</h4><p>Clear attribution to the relevant partner organisation(s) on every piece &mdash; this is a visibility and recognition tool for the network, not just a content dump.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">FEATURED</div><h4>Curated homepage spotlight</h4><p>Administrator tools to feature, archive, and rotate highlighted projects so the most relevant work doesn't get buried.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">CONTENT</div><h4 class="font-bold text-[#0054A8] mt-1">Six content types, one library</h4><p>Co-created courses, collaborative videos, joint research, field stories, shared toolkits, and campaign materials &mdash; filterable by partner, type, year, and region.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">GOVERNANCE</div><h4 class="font-bold text-[#0054A8] mt-1">Submission &rarr; review &rarr; publish</h4><p>Partner organisations can contribute; nothing goes live without Aflatoun's review and approval. Editorial control stays exactly where the ToR places it.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">ATTRIBUTION</div><h4 class="font-bold text-[#0054A8] mt-1">Every item credited</h4><p>Clear attribution to the relevant partner organisation(s) on every piece &mdash; this is a visibility and recognition tool for the network, not just a content dump.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">FEATURED</div><h4 class="font-bold text-[#0054A8] mt-1">Curated homepage spotlight</h4><p>Administrator tools to feature, archive, and rotate highlighted projects so the most relevant work doesn't get buried.</p></div>
         </div>
 
         <div class="bg-[#0054A8] rounded-lg p-5 my-6 text-white">
           <div class="text-sm font-semibold tracking-widest uppercase text-white block mb-1">Relevant experience</div>
-          <h4>Transform Health &mdash; Women in Digital Health Directory</h4>
+          <h4 class="font-bold text-white mt-1">Transform Health &mdash; Women in Digital Health Directory</h4>
           <p>A public-facing, filterable directory built for Transform Health Coalition at zero ongoing infrastructure cost &mdash; interactive discovery, storytelling, and filtering in React, delivered full proposal-to-live-demo in 3.5 weeks.</p>
           <p class="text-sm opacity-80 mt-3"><strong>Why it matters for Aflatoun:</strong> same structural problem — many contributors, one trustworthy public face, built to sustain without ongoing developer cost.</p>
           <a href="https://tich-labs.github.io/transform-health-directory/" target="_blank">View the directory &rarr;</a>
@@ -598,15 +717,15 @@ section.view{display:none!important;}section.view.active{display:block!important
 
       <!-- ============ ACCESS / RBAC DEMO ============ -->
       <section class="view" id="view-access">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Try the role-gating<br/>yourself, <em>right now.</em></h1>
-        <p class="text-sm text-black max-w-full">This is the safeguarding-critical part of the brief, made tangible. Switch roles below and watch what each person can actually reach &mdash; this is server-enforced logic, not a UI suggestion.</p>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Try the role-gating<br/>yourself, <em>right now.</em></h1>
+        <p class="text-sm text-black max-w-full">This is the safeguarding-critical part of the brief, made tangible. Switch roles below and watch what each person can actually reach &mdash; this demo illustrates the access control model. In production, all role-based permissions are enforced server-side; no client-side workaround can override them.</p>
 
         <div class="flex gap-2 flex-wrap my-4">
-          <button class="text-sm font-semibold bg-[#0054A8] text-white border-[#0054A8] px-3 py-1.5 rounded-lg cursor-pointer" onclick="setRole('admin', this)">Super Administrator</button>
-          <button class="text-sm font-semibold bg-white border border-[#D4C4BD] text-black px-3 py-1.5 rounded-lg cursor-pointer" onclick="setRole('content', this)">Content Manager</button>
-          <button class="text-sm font-semibold bg-white border border-[#D4C4BD] text-black px-3 py-1.5 rounded-lg cursor-pointer" onclick="setRole('partner', this)">Partner Administrator</button>
-          <button class="text-sm font-semibold bg-white border border-[#D4C4BD] text-black px-3 py-1.5 rounded-lg cursor-pointer" onclick="setRole('facilitator', this)">Facilitator / Teacher</button>
-          <button class="text-sm font-semibold bg-white border border-[#D4C4BD] text-black px-3 py-1.5 rounded-lg cursor-pointer" onclick="setRole('staff', this)">Partner Staff</button>
+          <button class="role-btn active" onclick="setRole('admin', this)">Super Administrator</button>
+          <button class="role-btn" onclick="setRole('content', this)">Content Manager</button>
+          <button class="role-btn" onclick="setRole('partner', this)">Partner Administrator</button>
+          <button class="role-btn" onclick="setRole('facilitator', this)">Facilitator / Teacher</button>
+          <button class="role-btn" onclick="setRole('staff', this)">Partner Staff</button>
         </div>
 
         <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 mt-2">
@@ -629,16 +748,20 @@ section.view{display:none!important;}section.view.active{display:block!important
           <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" onclick="goTo('stack')"><span style="text-align:right;"><span class="text-sm uppercase tracking-wider text-[#6B7280] block">Next</span>Tech &amp; stack</span> &rarr;</button>
         </div>
       </section>
-
-      <!-- ============ STACK ============ -->
+<!-- ============ STACK ============ -->
       <section class="view" id="view-stack">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Own the experience.<br/>Borrow the <em>plumbing.</em></h1>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Own the experience.<br/>Borrow the <em>plumbing.</em></h1>
         <p class="text-sm text-black max-w-full">A non-profit running this for years can't afford either extreme: a from-scratch LMS core we alone understand, or a single vendor's platform with pricing that creeps. Here's the honest middle we propose, and why.</p>
+
+        <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #e8bc23 !important;">
+          <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">This is the part of the proposal I'd put my name on</span>
+          <p>Low running cost isn't a line item I added for this brief &mdash; it's the thing I'm known for. AskRafikey runs Kenya's first AI-powered SRHR chatbot, a 7-person team, 9 partner organisations, on infrastructure I deliberately kept cheap to operate, and it's still running today without a developer on retainer. Every recommendation below is built with that same discipline: choose the open-source or pay-as-you-go option first, and only reach for a managed service when the operational savings are worth losing some control.</p>
+        </div>
 
         <h2 class="text-lg font-bold text-[#0054A8] mb-3 mt-6">The shape of the decision</h2>
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">WHAT WE BUILD CUSTOM</div><h4>The experience layer</h4><p>Dashboard, navigation, RBAC and safeguarding logic, audit logging, Collaboration Showcase, and the AI Assistant embed shell &mdash; the parts that define how it feels to use, and where the safeguarding stakes live.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">WHAT WE DON'T REINVENT</div><h4>Compliance-grade plumbing</h4><p>SCORM/xAPI/AICC playback and tracking, H5P interactive content, and live-session infrastructure &mdash; solved, hardened, open-source territory. Rebuilding it would waste budget and create risk Aflatoun doesn't need to carry.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">WHAT WE BUILD CUSTOM</div><h4 class="font-bold text-[#0054A8] mt-1">The experience layer</h4><p>Dashboard, navigation, RBAC and safeguarding logic, audit logging, Collaboration Showcase, and the AI Assistant embed shell &mdash; the parts that define how it feels to use, and where the safeguarding stakes live.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">WHAT WE DON'T REINVENT</div><h4 class="font-bold text-[#0054A8] mt-1">Compliance-grade plumbing</h4><p>SCORM/xAPI/AICC playback and tracking, H5P interactive content, and live-session infrastructure &mdash; solved, hardened, open-source territory. Rebuilding it would waste budget and create risk Aflatoun doesn't need to carry.</p></div>
         </div>
 
         <h3 class="text-lg font-bold text-[#0054A8] mt-6 mb-2">Platform recommendation</h3>
@@ -769,7 +892,7 @@ section.view{display:none!important;}section.view.active{display:block!important
 
         <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #0078C0 !important;">
           <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">What this means for cost</span>
-          <p>Almost every component with a recurring fee in a typical LMS proposal &mdash; the LMS licence, the LRS, the analytics platform &mdash; is open-source and self-hosted here instead. For each layer we have a near-zero-cost path and a slightly more managed path, so Aflatoun can choose the balance between low operating cost and lower operational effort. See the full <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" style="display:inline; font-size:inherit;" onclick="goTo('budget')">budget breakdown &rarr;</button>.</p>
+          <p>Almost every component with a recurring fee in a typical LMS proposal &mdash; the LMS licence, the LRS, the analytics platform &mdash; is open-source and self-hosted here instead. For each layer we have a near-zero-cost path and a slightly more managed path, so Aflatoun can choose the balance between low operating cost and lower operational effort. This is the same low-running-cost discipline AskRafikey has proven in production for over a year &mdash; not a promise made for this proposal, a pattern we already operate. See the full <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" style="display:inline; font-size:inherit;" onclick="goTo('budget')">budget breakdown &rarr;</button>.</p>
         </div>
 
         <div class="bg-[#F7F4EF] border border-[#D4C4BD] rounded p-4 my-5">
@@ -782,22 +905,26 @@ section.view{display:none!important;}section.view.active{display:block!important
           <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" onclick="goTo('approach')"><span style="text-align:right;"><span class="text-sm uppercase tracking-wider text-[#6B7280] block">Next</span>Approach</span> &rarr;</button>
         </div>
       </section>
-
-      <!-- ============ APPROACH ============ -->
+<!-- ============ APPROACH ============ -->
       <section class="view" id="view-approach">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Discovery first.<br/>Deploy with <em>confidence.</em></h1>
-        <p class="text-sm text-black max-w-full">We don't start with code. We start with the people who'll actually use this &mdash; partner staff, facilitators, ToTs &mdash; and work backwards to the right architecture.</p>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Discovery first.<br/>Deploy with <em>confidence.</em></h1>
+        <p class="text-sm text-black max-w-full mb-4">We don't start with code. We start with the people who'll actually use this &mdash; partner staff, facilitators, ToTs &mdash; and work backwards to the right architecture.</p>
+
+        <div class="bg-white border border-[#D4C4BD] rounded p-4 mb-5" style="border-left:3px solid #37b04b !important;">
+          <span class="text-sm font-semibold tracking-widest uppercase text-[#37b04b] block mb-1">Co-design &amp; co-creation from the start</span>
+          <p>Participation is not a phase — it is a method. From the first week, we involve the people who will use this platform: facilitators, partner administrators, Trainers of Trainers, and programme staff. We run structured co-design sessions to understand real workflows, surface hidden constraints, and validate assumptions before committing to any design or technical decision. User groups are engaged for iterative feedback throughout — not just at UAT. What we build reflects how people actually work, not how we assume they do.</p>
+        </div>
 
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 1 &middot; WEEKS 1&ndash;3</div><h4>Discovery &amp; architecture</h4><p>User journey mapping with Aflatoun staff and sample partners. Technical specification covering all four sections, the RBAC model, and the AI integration approach. Reviewed before any code is written.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 2 &middot; WEEKS 4&ndash;6</div><h4>UX/UI design</h4><p>At least 3 high-fidelity mockups, full wireframes, and a style guide &mdash; approved by Aflatoun before development begins, exactly as the ToR requires.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 3 &middot; WEEKS 7&ndash;22</div><h4>Development &amp; integration</h4><p>Full build across all four sections plus the AI tool integration. Staging environment open throughout for ongoing Aflatoun review &mdash; no surprises at the end.</p></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 4 &middot; WEEKS 23&ndash;26</div><h4>UAT &amp; launch</h4><p>Testing with Aflatoun staff and partners across different regions and connectivity conditions. Staff training on administration, content, and user management.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 1 &middot; WEEKS 1&ndash;3</div><h4 class="font-bold text-[#0054A8] mt-1">Discovery &amp; architecture</h4><p>Co-design sessions with Aflatoun staff, sample partners, and end-user representatives. User journey mapping across all roles. Technical specification covering all four sections, the RBAC model, and the AI integration approach &mdash; reviewed and signed off before any code is written.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 2 &middot; WEEKS 4&ndash;6</div><h4 class="font-bold text-[#0054A8] mt-1">UX/UI design</h4><p>At least 3 high-fidelity mockups, full wireframes, and a style guide — designed with user group input and approved by Aflatoun before development begins, exactly as the ToR requires.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 3 &middot; WEEKS 7&ndash;22</div><h4 class="font-bold text-[#0054A8] mt-1">Development &amp; integration</h4><p>Full build across all four sections plus the AI tool integration. Staging environment open throughout for ongoing Aflatoun and user group review &mdash; with structured checkpoints to incorporate feedback before each phase is closed.</p></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">PHASE 4 &middot; WEEKS 23&ndash;26</div><h4 class="font-bold text-[#0054A8] mt-1">UAT &amp; launch</h4><p>Structured user acceptance testing with Aflatoun staff, partner representatives, and end users across different regions and connectivity conditions. Staff training on administration, content management, and user management before go-live.</p></div>
         </div>
 
         <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #0078C0 !important;">
           <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">Our commitment</span>
-          <p>Every build decision is made against one question: can Aflatoun's own team run this without us in six months? Documentation and admin training are treated as first-class deliverables, not an afterthought at the end.</p>
+          <p>Every build decision is made against one question: can Aflatoun's own team run this without us in six months? Co-design ensures the platform reflects real needs from day one. Documentation and administrator training are treated as first-class deliverables, not an afterthought at the end.</p>
         </div>
 
         <div class="flex justify-between items-center mt-10 pt-6 border-t border-[#D4C4BD]">
@@ -808,7 +935,7 @@ section.view{display:none!important;}section.view.active{display:block!important
 
       <!-- ============ TIMELINE ============ -->
       <section class="view" id="view-timeline">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">8 months.<br/><em>No surprises.</em></h1>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">8 months.<br/><em>No surprises.</em></h1>
         <p class="text-sm text-black max-w-full">Contract signing targeted for 20 July 2026, go-live targeted for February 2027, with six months of post-launch support included in that window.</p>
 
         <div class="flex gap-0.5 mb-1" style="margin-left:calc(170px + 0.9rem);">
@@ -830,8 +957,13 @@ section.view{display:none!important;}section.view.active{display:block!important
 
       <!-- ============ DELIVERABLES ============ -->
       <section class="view" id="view-deliverables">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Everything the ToR<br/>requires. <em>Mapped directly.</em></h1>
-        <p class="text-sm text-black max-w-full">Each line below answers a specific requirement in the Scope of Work section of the ToR.</p>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Everything the ToR<br/>requires. <em>Outlined clearly.</em></h1>
+        <p class="text-sm text-black max-w-full mb-4">Seven deliverables, mapped directly to the Scope of Work section of the ToR.</p>
+
+        <div class="bg-white border border-[#D4C4BD] rounded p-4 mb-5" style="border-left:3px solid #37b04b !important;">
+          <span class="text-sm font-semibold tracking-widest uppercase text-[#37b04b] block mb-1">Our approach to delivery</span>
+          <p>Co-creation and deep understanding of user needs are central to how we work. We design with the people who will use this platform — facilitators, administrators, programme teams, and learner communities — not only for them. This participatory approach is embedded across the discovery and UX phases, and carries through to training and handover. Platforms built with their users are platforms that get used.</p>
+        </div>
 
         <div class="flex gap-4 py-3 border-b border-[#D4C4BD]"><div class="text-lg font-bold text-[#0054A8] w-7 shrink-0">1</div><div><h4 class="font-bold">Technical specification document</h4><p>Architecture, RBAC model, data flow, AI integration approach, hosting recommendation, risk register. Reviewed before development starts.</p></div></div>
         <div class="flex gap-4 py-3 border-b border-[#D4C4BD]"><div class="text-lg font-bold text-[#0054A8] w-7 shrink-0">2</div><div><h4 class="font-bold">UX/UI wireframes, 3+ mockups, style guide</h4><p>Approved by Aflatoun before development begins, as specified.</p></div></div>
@@ -846,43 +978,47 @@ section.view{display:none!important;}section.view.active{display:block!important
           <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" onclick="goTo('handover')"><span style="text-align:right;"><span class="text-sm uppercase tracking-wider text-[#6B7280] block">Next</span>Handover &amp; sustainability</span> &rarr;</button>
         </div>
       </section>
-
-      <!-- ============ HANDOVER & SUSTAINABILITY ============ -->
+<!-- ============ HANDOVER & SUSTAINABILITY ============ -->
       <section class="view" id="view-handover">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Built to leave.<br/><em>You keep everything.</em></h1>
-        <p class="text-sm text-black max-w-full mb-5">Everything we build comes with the tools, training, and documentation Aflatoun's team needs to operate, modify, and hand it on without ever needing to call us. This is not optional &mdash; it is a requirement in the ToR and the central design principle of the entire platform.</p>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Designed for independence.<br/><em>Full ownership, from day one.</em></h1>
+        <p class="text-sm text-black max-w-full mb-5">Every platform component we deliver — from the administration interface to the content workflows — comes with the documentation, training, and processes Aflatoun's team needs to operate it independently. Handover is not a final phase; it is a design principle applied from the outset.</p>
+
+        <div class="bg-white border border-[#D4C4BD] rounded p-4 mb-5" style="border-left:3px solid #e8bc23 !important;">
+          <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">Our design standard</span>
+          <p>Platform sustainability is not an add-on to this proposal — it is the lens through which every technical decision is made. AskRafikey demonstrates this approach in production: a 7-person team and 9 partner organisations operate infrastructure designed from the outset for operational independence, without ongoing developer dependency. Aflatoun's requirement that the platform must function without its implementers is a standard we build to by default.</p>
+        </div>
 
         <div class="grid grid-cols-2 gap-4 mb-6">
           <div class="bg-white border border-[#D4C4BD] rounded-lg p-4">
             <div class="text-sm font-semibold tracking-widest uppercase text-black">DOCUMENTATION</div>
-            <h4>Technical documentation</h4>
-            <p>Complete configuration reference, API docs, RBAC setup guide, environment variables, deployment instructions, and database schema &mdash; structured so a new developer (or the same person six months later) can pick it up without context-switching through emails.</p>
+            <h4 class="font-bold text-[#0054A8] mt-1">Technical documentation</h4>
+            <p>Complete configuration reference, API documentation, RBAC setup guide, environment variables, deployment instructions, and database schema — structured so any developer can maintain the platform without relying on institutional memory from the original team.</p>
           </div>
           <div class="bg-white border border-[#D4C4BD] rounded-lg p-4">
             <div class="text-sm font-semibold tracking-widest uppercase text-black">TRAINING</div>
-            <h4>Admin training sessions</h4>
-            <p>Live training covering platform administration, content management, user management, and troubleshooting &mdash; designed for non-technical staff. Includes written guides and short video walkthroughs for common tasks.</p>
+            <h4 class="font-bold text-[#0054A8] mt-1">Administrator training</h4>
+            <p>Live training sessions covering platform administration, content management, user management, and troubleshooting — designed for non-technical staff. Supplemented by written guides and short video walkthroughs for ongoing reference.</p>
           </div>
           <div class="bg-white border border-[#D4C4BD] rounded-lg p-4">
             <div class="text-sm font-semibold tracking-widest uppercase text-black">CONTENT WORKFLOWS</div>
-            <h4>Content management without developer involvement</h4>
-            <p>All curriculum, course structure, and quiz content is managed through Moodle's built-in editor and our custom dashboard. No code changes needed to add, update, or archive content. Aflatoun's team retains full control.</p>
+            <h4 class="font-bold text-[#0054A8] mt-1">Non-technical content management</h4>
+            <p>All curriculum structure, course content, and assessments are managed through our custom administration dashboard — built on the Rails application shell and integrated with the H5P and SCORM toolchain. Aflatoun's team can add, update, and archive content without developer involvement at any stage.</p>
           </div>
           <div class="bg-white border border-[#D4C4BD] rounded-lg p-4">
             <div class="text-sm font-semibold tracking-widest uppercase text-black">CODE &amp; IP</div>
-            <h4>You own everything</h4>
-            <p>All custom code, configurations, documentation, and intellectual property developed in this engagement belongs to Aflatoun International. No licensing, no ongoing fees, no lock-in. The Moodle instance itself is yours to migrate, extend, or replace at any time.</p>
+            <h4 class="font-bold text-[#0054A8] mt-1">Full intellectual property transfer</h4>
+            <p>All custom code, configurations, documentation, and intellectual property developed in this engagement transfers entirely to Aflatoun International. No licensing terms, no ongoing fees, and no lock-in. The platform is yours to maintain, extend, or migrate at any time.</p>
           </div>
           <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 col-span-2">
             <div class="text-sm font-semibold tracking-widest uppercase text-black">SUPPORT PERIOD</div>
-            <h4>Six months post-launch support</h4>
-            <p>Covers bug fixes, security patches, and admin Q&A as specified in the ToR. After that period, the platform runs independently &mdash; no subscription, no retained retainer, no vendor dependency.</p>
+            <h4 class="font-bold text-[#0054A8] mt-1">Six months post-launch technical support</h4>
+            <p>Covers bug fixes, security patches, and administrator queries as specified in the ToR. After that period, the platform is fully self-sustaining — no subscription, no retainer, and no dependency on the original development team.</p>
           </div>
         </div>
 
         <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #e8bc23 !important;">
-          <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">Why this matters</span>
-          <p>Aflatoun's next strategic review, leadership change, or funding shift should not be constrained by a technology decision made today. Handover and independence are not afterthoughts in this proposal &mdash; they are the design constraint everything else is built around.</p>
+          <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">Why this matters for Aflatoun</span>
+          <p>Aflatoun's next strategic review, leadership transition, or funding cycle should not be constrained by the technology choices made in this engagement. Every decision in this proposal — the stack, the documentation approach, the training programme — is made with a single question in mind: will Aflatoun's own team be able to manage, adapt, and sustain this without external support? The answer must be yes before we ship.</p>
         </div>
 
         <div class="flex justify-between items-center mt-10 pt-6 border-t border-[#D4C4BD]">
@@ -893,28 +1029,101 @@ section.view{display:none!important;}section.view.active{display:block!important
 
       <!-- ============ BUDGET ============ -->
       <section class="view" id="view-budget">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Fully itemised.<br/><em>No surprises later.</em></h1>
-        <p class="text-sm text-black max-w-full">Figures are indicative and will be finalised in a scoping conversation. Professional fees are separated clearly from third-party infrastructure costs, all of which are kept to open-source or pay-as-you-go options by design.</p>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Fully itemised.<br/><em>No surprises later.</em></h1>
+        <p class="text-sm text-black max-w-full mb-1">Figures are indicative and will be finalised in a scoping conversation. Professional fees are separated clearly from third-party infrastructure costs, all of which are kept to open-source or pay-as-you-go options by design.</p>
+        <p class="text-sm text-black max-w-full mb-1">Fees reflect East African market rates for a Nairobi-based team and are invoiced in phases against delivery milestones — not as a single upfront payment. This structure protects Aflatoun: each phase is approved and signed off before the next begins.</p>
 
-        <h2 class="text-lg font-bold text-[#0054A8] mb-3 mt-6">Professional fees, by phase</h2>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Design &mdash; UX research, wireframes, mockups, style guide</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 2,500 <span class="font-normal text-[#6B7280]">(~5 days, senior designer)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Development &mdash; all four sections, RBAC, integrations, custom shell</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 14,000 <span class="font-normal text-[#6B7280]">(~6 weeks, full-stack team)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Testing &mdash; UAT facilitation, bug fixes, cross-connectivity testing</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 1,500 <span class="font-normal text-[#6B7280]">(~2 weeks, iterative)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Training &mdash; admin sessions, written guide, video walkthroughs</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 1,200 <span class="font-normal text-[#6B7280]">(~3 sessions + materials)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Documentation &mdash; technical spec, config reference, API docs</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 1,000 <span class="font-normal text-[#6B7280]">(~50-page deliverable)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Post-launch support &mdash; 6 months, SLA-based response</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 3,000 <span class="font-normal text-[#6B7280]">(EUR 500/mo, priority queue)</span></span></div>
+        <table class="w-full text-sm border-collapse mt-6 mb-2">
+          <thead>
+            <tr class="bg-[#0054A8] text-white">
+              <th class="text-left px-4 py-2 font-semibold rounded-tl-lg" colspan="2">Professional fees, by phase</th>
+              <th class="text-right px-4 py-2 font-semibold rounded-tr-lg">Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-[#D4C4BD]">
+              <td class="px-4 py-3 text-black font-medium w-1/3">Discovery &amp; co-design</td>
+              <td class="px-4 py-3 text-[#6B7280]">User sessions, journey mapping, technical scoping &mdash; Weeks 1&ndash;3, lead consultant</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 1,500</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD] bg-[#F7F4EF]">
+              <td class="px-4 py-3 text-black font-medium">Design</td>
+              <td class="px-4 py-3 text-[#6B7280]">UX research, wireframes, 3+ mockups, style guide &mdash; ~5 days, senior designer</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 2,500</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD]">
+              <td class="px-4 py-3 text-black font-medium">Development</td>
+              <td class="px-4 py-3 text-[#6B7280]">All four platform sections, RBAC, integrations, custom shell &mdash; Weeks 7&ndash;22, full-stack team</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 14,000</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD] bg-[#F7F4EF]">
+              <td class="px-4 py-3 text-black font-medium">Testing</td>
+              <td class="px-4 py-3 text-[#6B7280]">UAT facilitation, bug fixes, cross-connectivity testing &mdash; ~2 weeks, iterative</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 1,500</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD]">
+              <td class="px-4 py-3 text-black font-medium">Training</td>
+              <td class="px-4 py-3 text-[#6B7280]">Administrator sessions, written guide, video walkthroughs &mdash; ~3 sessions + materials</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 1,200</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD] bg-[#F7F4EF]">
+              <td class="px-4 py-3 text-black font-medium">Documentation</td>
+              <td class="px-4 py-3 text-[#6B7280]">Technical spec, configuration reference, API docs &mdash; ~50-page deliverable</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 1,000</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD]">
+              <td class="px-4 py-3 text-black font-medium">Post-launch support</td>
+              <td class="px-4 py-3 text-[#6B7280]">6 months, SLA-based response, priority queue &mdash; EUR 500/mo</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 3,000</td>
+            </tr>
+            <tr class="bg-[#F7F4EF]">
+              <td class="px-4 py-2 font-bold text-[#0054A8]" colspan="2">Professional fees subtotal</td>
+              <td class="px-4 py-2 text-right font-bold text-[#0054A8] whitespace-nowrap">EUR 24,700</td>
+            </tr>
+          </tbody>
+          <thead>
+            <tr class="bg-[#0054A8] text-white mt-4">
+              <th class="text-left px-4 py-2 font-semibold" colspan="2">Infrastructure &amp; third-party costs — Year 1</th>
+              <th class="text-right px-4 py-2 font-semibold">Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-[#D4C4BD]">
+              <td class="px-4 py-3 text-black font-medium">Hosting</td>
+              <td class="px-4 py-3 text-[#6B7280]">VPS, sized for current Aflatoun partner volume &mdash; EUR 50/mo, Hetzner or similar</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 600</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD] bg-[#F7F4EF]">
+              <td class="px-4 py-3 text-black font-medium">Email delivery</td>
+              <td class="px-4 py-3 text-[#6B7280]">Transactional, pay-as-you-go &mdash; ~EUR 10/mo, ~10k sends</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 120</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD]">
+              <td class="px-4 py-3 text-black font-medium">LRS</td>
+              <td class="px-4 py-3 text-[#6B7280]">TRAX LRS, self-hosted open source &mdash; free, MIT licence</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 0</td>
+            </tr>
+            <tr class="border-b border-[#D4C4BD] bg-[#F7F4EF]">
+              <td class="px-4 py-3 text-black font-medium">Live session hosting</td>
+              <td class="px-4 py-3 text-[#6B7280]">Self-hosted BigBlueButton &mdash; EUR 40/mo, separate VPS</td>
+              <td class="px-4 py-3 text-right font-semibold text-[#0054A8] whitespace-nowrap">EUR 480</td>
+            </tr>
+            <tr class="bg-[#F7F4EF]">
+              <td class="px-4 py-2 font-bold text-[#0054A8]" colspan="2">Infrastructure subtotal</td>
+              <td class="px-4 py-2 text-right font-bold text-[#0054A8] whitespace-nowrap">EUR 1,200</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr style="border-top:2px solid #0054A8;">
+              <td class="px-4 py-3 font-bold text-[#0054A8] text-base" colspan="2">Total &mdash; Year 1, all-in</td>
+              <td class="px-4 py-3 text-right font-bold text-[#0054A8] text-base whitespace-nowrap">~EUR 25,900</td>
+            </tr>
+          </tfoot>
+        </table>
 
-        <h2 class="text-lg font-bold text-[#0054A8] mb-3 mt-6">Infrastructure &amp; third-party costs &mdash; Year 1</h2>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Hosting &mdash; VPS, sized for current Aflatoun partner volume</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 600 <span class="font-normal text-[#6B7280]">(EUR 50/mo, Hetzner or similar)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Email delivery &mdash; transactional, pay-as-you-go</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 120 <span class="font-normal text-[#6B7280]">(~EUR 10/mo, ~10k sends)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">LRS &mdash; TRAX LRS, self-hosted open source</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 0 <span class="font-normal text-[#6B7280]">(free, MIT licence)</span></span></div>
-        <div class="flex items-baseline justify-between py-2 border-b border-[#D4C4BD] text-sm"><span class="text-black flex-1">Live session hosting &mdash; self-hosted BigBlueButton</span><span class="font-semibold text-[#0054A8] shrink-0">EUR 480 <span class="font-normal text-[#6B7280]">(EUR 40/mo, separate VPS)</span></span></div>
-
-        <div class="flex items-baseline justify-between pt-3 mt-2 text-sm" style="border-top:2px solid #0054A8 !important;"><span>Total &mdash; Year 1, all-in</span><span class="font-semibold text-[#0054A8] shrink-0">~EUR 24,400</span></div>
-
-        <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="margin-top:1.3rem;border-left:3px solid #0078C0 !important;">
-          <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">From Year 2</span>
-          <p>Running costs drop to infrastructure only &mdash; hosting, email, and any continued support retainer &mdash; roughly <strong>EUR 1,200&ndash;2,000 per year</strong>. No licence renewals, no per-user fees, no platform that gets more expensive as Aflatoun's network grows. This is the sustainable model the ToR asks for, stated in real numbers.</p>
+        <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="margin-top:1.3rem;border-left:3px solid #e8bc23 !important;">
+          <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">From Year 2 &mdash; the number that matters most</span>
+          <p>Running costs drop to infrastructure only &mdash; hosting, email, and any continued support retainer &mdash; roughly <strong>EUR 1,200&ndash;2,000 per year</strong>. No licence renewals, no per-user fees, no platform that gets more expensive as Aflatoun's network grows. This is the same low-running-cost outcome AskRafikey has sustained in production: built once, kept cheap, kept independent. That is the standard I am proposing Aflatoun hold us to.</p>
         </div>
 
         <div class="flex justify-between items-center mt-10 pt-6 border-t border-[#D4C4BD]">
@@ -922,15 +1131,14 @@ section.view{display:none!important;}section.view.active{display:block!important
           <button class="flex items-center gap-2 text-sm font-semibold text-[#0054A8] bg-transparent border-none cursor-pointer" onclick="goTo('team')"><span style="text-align:right;"><span class="text-sm uppercase tracking-wider text-[#6B7280] block">Next</span>Team &amp; proof</span> &rarr;</button>
         </div>
       </section>
-
-      <!-- ============ TEAM ============ -->
+<!-- ============ TEAM ============ -->
       <section class="view" id="view-team">
-                <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Built this before.<br/><em>For organisations like yours.</em></h1>
+        <h1 class="text-[clamp(1.6rem,4vw,2.4rem)] font-bold text-[#0054A8] leading-tight mb-1">Built this before.<br/><em>For organisations like yours.</em></h1>
 
         <div class="bg-white border border-[#D4C4BD] rounded-lg p-5 flex gap-4 my-5">
           <div class="w-14 h-14 rounded-full bg-[#0054A8] text-white flex items-center justify-center text-xl font-bold shrink-0">NT</div>
           <div>
-            <div class="text-base font-bold text-[#0054A8]">Naijeria Toweett</div>
+            <a href="https://www.linkedin.com/in/naijeriatoweett/" target="_blank" class="text-base font-bold text-[#0054A8] no-underline hover:underline">Naijeria Toweett ↗</a>
             <div class="text-sm text-black font-semibold">Lead Consultant &middot; Product Strategy, Architecture &amp; Delivery</div>
             <p style="max-width:none;">10+ years building mission-driven digital platforms across health, governance, and education in Africa. Former Girl Effect Global Technical Manager, leading a Moodle-based e-learning platform across four countries. Founder of Tich Labs and Mama Tech. PMDPro Trainer of Trainers, certified to design cascade-ready training materials &mdash; directly relevant to the staff training deliverable in this ToR.</p>
             <div class="flex flex-wrap gap-1 mt-3">
@@ -939,14 +1147,10 @@ section.view{display:none!important;}section.view.active{display:block!important
           </div>
         </div>
 
-        <div class="bg-[#F7F4EF] border border-[#D4C4BD] rounded-lg p-6 my-6">
-          <div class="flex items-center gap-3 mb-3"><span class="text-sm font-semibold tracking-widest uppercase text-[#6B7280]">Application materials</span></div>
-          <h3 class="text-xl font-bold text-[#0054A8] mb-2">Supporting documents</h3>
-          <p class="text-sm text-black">CV, cover letter, and proposal will be available as downloadable links here.</p>
-        </div>
 
         <h2 class="text-lg font-bold text-[#0054A8] mb-3 mt-8">The Mama Tech / Tich Labs consulting team</h2>
-        <p class="text-sm text-black max-w-full mb-4">They delivered. <a href="https://rafikey-portfolio.lovable.app/" target="_blank" class="text-[#0054A8] font-semibold no-underline">View the full case study &rarr;</a></p>
+        <p class="text-sm text-black max-w-full mb-1">They delivered. <a href="https://rafikey-portfolio.lovable.app/" target="_blank" class="text-[#0054A8] font-semibold no-underline">View the full case study &rarr;</a></p>
+        <p class="text-sm text-black mb-4">CVs available on request.</p>
 
         <div class="grid grid-cols-3 gap-4 mb-6">          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex gap-4 items-start">
             <div class="w-12 h-12 rounded-full bg-[#0054A8] text-white flex items-center justify-center text-base font-bold shrink-0">FK</div>
@@ -954,7 +1158,7 @@ section.view{display:none!important;}section.view.active{display:block!important
               <div class="text-sm font-bold text-[#0054A8]">Felix Kuria</div>
               <div class="text-sm text-black font-semibold">AI &amp; ML Engineer</div>
               <div class="text-sm uppercase tracking-wider text-[#6B7280] mt-0.5">Role on AskRafikey: Full Stack Developer &amp; AI Solutions Architect</div>
-              <p class="text-sm mt-1">Builds intelligent, user-centered systems at Bayes &mdash; designing AI agents that automate workflows and support data-driven decisions. Passionate about applying AI responsibly to improve education, health, and governance.</p>
+              <p class="text-sm mt-1">Builds intelligent, user-centred systems &mdash; designing AI agents that automate workflows and support data-driven decisions. Passionate about applying AI responsibly to improve education, health, and governance.</p>
             </div>
           </div>
 
@@ -1012,16 +1216,38 @@ section.view{display:none!important;}section.view.active{display:block!important
 
         <h2 class="text-lg font-bold text-[#0054A8] mb-3 mt-6">Comparable work, publicly viewable</h2>
         <div class="grid grid-cols-2 gap-3 my-5">
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">01</div><h4>AskRafikey</h4><p>AI-powered SRHR chatbot. 7-person team, 9 partner organisations, youth co-design, gamification, admin CMS with zero developer dependency.</p><a href="https://askrafikey.com" target="_blank" style="font-size:0.74rem; color:black; font-weight:600; text-decoration:none;">askrafikey.com &rarr;</a></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">02</div><h4>Girl Effect TEGA Tech</h4><p>Led redesign of a Moodle-based e-learning platform across Kenya, Tanzania, Ethiopia, South Africa &mdash; cross-country rollout, non-technical handover.</p><span style="font-size:0.74rem; color:black;">Reference available on request</span></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">03</div><h4>Transform Health Directory</h4><p>Public directory with non-technical admin CMS, zero ongoing infrastructure cost, delivered in 3.5 weeks.</p><a href="https://tich-labs.github.io/transform-health-directory/" target="_blank" style="font-size:0.74rem; color:black; font-weight:600; text-decoration:none;">View directory &rarr;</a></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">04</div><h4>NairobiTalks</h4><p>Filterable civic dashboard delivered in a 1.5-day co-design sprint with the World Bank and Nairobi County Government.</p><span style="font-size:0.74rem; color:black;">Reference: World Bank / Nairobi County</span></div>
-          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">05</div><h4>Nailab Startup Portal</h4><p>Built the startup programme website for Nailab &mdash; Kenya's leading incubator and accelerator &mdash; supporting founders with skills, mentorship, and funding access across Africa.</p><a href="http://startup.nailab.org/" target="_blank" style="font-size:0.74rem; color:black; font-weight:600; text-decoration:none;">startup.nailab.org &rarr;</a></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">01</div><h4 class="font-bold text-[#0054A8] mt-1">AskRafikey</h4><p>AI-powered SRHR chatbot. 7-person team, 9 partner organisations, youth co-design, gamification, admin CMS with zero developer dependency.</p><a href="https://askrafikey.com" target="_blank" style="font-size:0.74rem; color:black; font-weight:600; text-decoration:none;">askrafikey.com &rarr;</a></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">02</div><h4 class="font-bold text-[#0054A8] mt-1">Girl Effect TEGA Tech</h4><p>Led redesign of a Moodle-based e-learning platform across Kenya, Tanzania, Ethiopia, South Africa &mdash; cross-country rollout, non-technical handover.</p><span style="font-size:0.74rem; color:black;">Reference available on request</span></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">03</div><h4 class="font-bold text-[#0054A8] mt-1">Transform Health Directory</h4><p>Public directory with non-technical admin CMS, zero ongoing infrastructure cost, delivered in 3.5 weeks.</p><a href="https://tich-labs.github.io/transform-health-directory/" target="_blank" style="font-size:0.74rem; color:black; font-weight:600; text-decoration:none;">View directory &rarr;</a></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">04</div><h4 class="font-bold text-[#0054A8] mt-1">NairobiTalks</h4><p>Filterable civic dashboard delivered in a 1.5-day co-design sprint with the World Bank and Nairobi County Government.</p><span style="font-size:0.74rem; color:black;">Reference: World Bank / Nairobi County</span></div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4"><div class="text-sm font-semibold tracking-widest uppercase text-black">05</div><h4 class="font-bold text-[#0054A8] mt-1">Nailab Startup Portal</h4><p>Built the startup programme website for Nailab &mdash; Kenya's leading incubator and accelerator &mdash; supporting founders with skills, mentorship, and funding access across Africa.</p><a href="http://startup.nailab.org/" target="_blank" style="font-size:0.74rem; color:black; font-weight:600; text-decoration:none;">startup.nailab.org &rarr;</a></div>
         </div>
 
-        <div class="bg-white border border-[#D4C4BD] rounded p-4 my-5" style="border-left:3px solid #0078C0 !important;">
-          <span class="text-sm font-semibold tracking-widest uppercase text-black block mb-1">References</span>
-          <p>Three professional references from comparable projects available on request, alongside full CV and any additional work samples Aflatoun would like to see.</p>
+        <h2 class="text-lg font-bold text-[#0054A8] mb-3 mt-8">References</h2>
+        <p class="text-sm text-black max-w-full mb-4">Four professional references from comparable projects, available to contact directly.</p>
+        <div class="text-sm text-black mb-3">Contacts available on request.</div>
+        <div class="grid grid-cols-4 gap-3 mb-6">
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex flex-col">
+            <div class="text-sm font-bold text-[#0054A8]">Terryann Gachie</div>
+            <div class="text-sm text-black font-semibold mt-0.5">Country Director, Love Matters Kenya</div>
+            <div class="mt-auto pt-3"><span class="inline-flex text-sm font-medium px-2 py-0.5 rounded-lg bg-[#A0B8AC] text-[#0054A8]">AskRafikey Project</span></div>
+          </div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex flex-col">
+            <div class="text-sm font-bold text-[#0054A8]">Pamela Malinga</div>
+            <div class="text-sm text-black font-semibold mt-0.5">ICT4D Consultant</div>
+            <div class="text-sm text-black mt-0.5">Former Head of Department, Girl Effect — digital technology solutions for humanitarian and development contexts, with expertise in AYSRH, GBV, and economic empowerment for adolescent girls and young women.</div>
+            <div class="mt-auto pt-3"><span class="inline-flex text-sm font-medium px-2 py-0.5 rounded-lg bg-[#A0B8AC] text-[#0054A8]">TEGA Tech Project</span></div>
+          </div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex flex-col">
+            <div class="text-sm font-bold text-[#0054A8]">Terry Mathenge</div>
+            <div class="text-sm text-black font-semibold mt-0.5">Senior Project Manager, Digital Health Delivery &amp; Transformation</div>
+            <div class="mt-auto pt-3"><span class="inline-flex text-sm font-medium px-2 py-0.5 rounded-lg bg-[#A0B8AC] text-[#0054A8]">TEGA Tech Project</span></div>
+          </div>
+          <div class="bg-white border border-[#D4C4BD] rounded-lg p-4 flex flex-col">
+            <div class="text-sm font-bold text-[#0054A8]">Furaha Telewa</div>
+            <div class="text-sm text-black font-semibold mt-0.5">Program Lead, Girl Effect</div>
+            <div class="mt-auto pt-3"><span class="inline-flex text-sm font-medium px-2 py-0.5 rounded-lg bg-[#A0B8AC] text-[#0054A8]">Girl Effect &mdash; TEGA Stakeholder</span></div>
+          </div>
         </div>
 
         <div class="flex justify-between items-center mt-10 pt-6 border-t border-[#D4C4BD]">
@@ -1048,11 +1274,11 @@ function goTo(view){
     course:'Home / Proposal overview',
     welcome:'Home / Dashboard',
     context:'Home / The need',
-    training:'Platform sections / Training Hub',
-    elearning:'Platform sections / eLearning Centre',
-    ai:'Platform sections / AI Assistant',
-    showcase:'Platform sections / Showcase',
-    access:'Platform sections / Roles &amp; access',
+    training:'Product proposal / Training Hub',
+    elearning:'Product proposal / eLearning Centre',
+    ai:'Product proposal / AI Assistant',
+    showcase:'Product proposal / Showcase',
+    access:'Product proposal / Roles &amp; access',
     stack:'The proposal / Tech &amp; stack',
     approach:'The proposal / Approach',
     timeline:'The proposal / Timeline',
@@ -1143,6 +1369,5 @@ function setRole(role, btn){
   }
 }
 </script>
-
 </body>
 </html>
